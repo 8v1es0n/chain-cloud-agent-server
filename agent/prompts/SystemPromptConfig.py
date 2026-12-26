@@ -15,9 +15,11 @@ class SystemPromptConfig:
     """支持热更新（轮询）的系统提示词配置"""
 
     chat_risk_message: str = ""
+    chat_refresh_token_risk_message: str = ""
 
     _config_map: dict = field(default_factory=lambda: {
         PROMPT_RISK_CHAT_DATA_ID: "chat_risk_message",
+        PROMPT_REFRESH_TOKEN_RISK_CHAT_DATA_ID: "chat_refresh_token_risk_message",
     })
 
     _snapshots: dict = field(default_factory=dict)  # 用于存放 MD5 快照
