@@ -1,4 +1,5 @@
 from agent.BaseAgent import BaseAgent
+from agent.carriage.ComputeCarriageAgent import compute_carriage_agent
 from agent.risk.RiskControlAgent import risk_control_agent
 from agent.risk.RefreshTokenRiskControlAgent import refresh_token_risk_control_agent
 
@@ -6,4 +7,5 @@ from agent.risk.RefreshTokenRiskControlAgent import refresh_token_risk_control_a
 AGENTS: dict[int, BaseAgent] = {
     risk_control_agent.id(): risk_control_agent,
     refresh_token_risk_control_agent.id(): refresh_token_risk_control_agent,
+    compute_carriage_agent.id(): compute_carriage_agent,
 }
