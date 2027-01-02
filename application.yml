@@ -35,6 +35,8 @@ ai:
         real: agent/dispatch/transport_task/models/real_model.pkl
   parcel-item-check: # 包裹物品校验智能体配置
     bert-confidence-threshold: 0.90
+  organ-type: # 机构类型识别智能体配置
+    confidence-threshold: 0.80
 
 prompt:
   risk: risk-agent-system-message.txt
